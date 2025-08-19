@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet');
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+body{
+    background-color: #000;
+    color: #f6f6f6;
+    box-sizing: border-box;
+}
+
+.header{
+    padding: 2% 0% 0% 15%;
+}
+
+.headerMenu{
+    display: flex;
+    gap: 80px;
+
+}
+
+.headerMenuLink{
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #22D4FD;
+    text-decoration: none;
+}
+
+.presentacion{
+    display: flex;
+    align-items: center;
+    padding: 3% 15%;
+    justify-content: space-between;
+    gap: 82px;
+}
+
+.presentacionContenido{
+    width: 50% ;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.presentacionContenidoTitulo{
+    font-size: 2.25rem;
+    font-family: "Krona One", sans-serif;
+}
+
+.titulo-destaque{
+    color: #22D4FD;
+}
+
+.presentacionContenidoParrafo{
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.5rem;
+}
+
+.presentacionEnlaces{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+.presentacionEnlacesSubtitulo{
+    font-family: "Kroma One", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.presentacionEnlacesLink{
+    width: 50%;
+    text-align: center;
+    padding: 21.5px 0;
+    border-radius: 8px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #F6F6F6;
+    border: 2px solid #22D4FD;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.presentacionEnlacesLink:hover{
+    background-color: #272727;
+}
+
+.presentacionImagen{
+    width: 50%;
+}
+
+.footer{
+    background-color: #22D4FD;
+    padding: 26px;
+    color: #000;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+@media (max-width: 1200px){
+
+    .header{
+        padding: 10%;
+    }
+    .headerMenu{
+        justify-content: center;
+    }
+    .presentacion{
+        flex-direction: column-reverse;
+        padding: 5%;
+    }
+    .presentacionContenido{
+        width: auto;
+    }
+}
